@@ -1,0 +1,16 @@
+{
+  "name": "my-first-mcp",
+  "version": "1.0.0",
+  "description": "My first MCP server - a simple weather tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
